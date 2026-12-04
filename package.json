@@ -1,0 +1,23 @@
+{
+  "name": "@panaweb/srt-to-text",
+  "version": "1.0.0",
+  "description": "Zero-dependency SRT & VTT subtitle converter to plain text, timestamped notes, or Markdown",
+  "type": "module",
+  "main": "./index.js",
+  "bin": {
+    "srt-to-text": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/convert.test.js"
+  },
+  "keywords": ["srt", "vtt", "subtitles", "captions", "transcript", "markdown", "youtube-transcript", "cli"],
+  "homepage": "https://panaweb.top/downscript/srt-to-text.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Panaweb-LLC/srt-to-text.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
